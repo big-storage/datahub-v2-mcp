@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "dataset": "sec-8k",
+ "item": {
+  "id": "0001213900-26-132821",
+  "dataset": "sec-8k",
+  "published_at": "2026-12-28",
+  "updated_at": null,
+  "title": "LightWave Acquisition Corp. — 8-K item 5.07",
+  "category": "5.07",
+  "severity_or_status": "8-K",
+  "source_key": "0001213900-26-132821",
+  "archive_key": "archives/sec-8k/2026-12.jsonl.gz",
+  "summary_short": "LightWave Acquisition Corp. filed Form 8-K on 2026-12-28 reporting item(s) 5.07. Period 2026-12-24.",
+  "meta": {
+   "cik": "2061379",
+   "form": "8-K",
+   "items": [
+    "5.07"
+   ],
+   "period": "2026-12-24",
+   "sic": "6770",
+   "biz": "Menlo Park, CA"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "dataset": "federal-register",
+ "query": {
+  "q": "privacy",
+  "since": "2026-09-01",
+  "until": "2026-12-31",
+  "category": null,
+  "severity": null,
+  "limit": 2,
+  "offset": 0
+ },
+ "count": 2,
+ "total": 120,
+ "total_capped": false,
+ "has_more": true,
+ "pagination": {
+  "total": 120,
+  "total_capped": false,
+  "limit": 2,
+  "offset": 0,
+  "returned": 2,
+  "has_more": true
+ },
+ "items": [
+  {
+   "id": "C1-2026-20951",
+   "dataset": "federal-register",
+   "published_at": "2026-11-16",
+   "updated_at": null,
+   "title": "Privacy Act of 1974; Matching Program",
+   "category": "Defense Department",
+   "severity_or_status": "Notice",
+   "source_key": "C1-2026-20951",
+   "archive_key": "archives/federal-register/2026-11.jsonl.gz",
+   "summary_short": "Privacy Act of 1974; Matching Program"
+  },
+  {
+   "id": "2026-18801",
+   "dataset": "federal-register",
+   "published_at": "2026-09-15",
+   "updated_at": null,
+   "title": "Privacy Act of 1974; System of Records",
+   "category": "State Department",
+   "severity_or_status": "Notice",
+   "source_key": "2026-18801",
+   "archive_key": "archives/federal-register/2026-09.jsonl.gz",
+   "summary_short": "In accordance with the Privacy Act of 1974, as amended by the Computer Matching and Privacy Protection Act of 1988 and the Computer Matching and Privacy Protection Amendments of 1990 (Privacy Act), and Office of Management and Budget (OMB) guidance on the conduct of computer matching, the Department of State (\"Department\") proposes to establish a matching program with the U.S. Department of the T…"
+  }
+ ]
+}

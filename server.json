@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.big-storage/datahub-v2-mcp",
+  "title": "Data Hub v2 — US Public Data Search",
+  "description": "Search 860k US public records: CVEs, clinical trials, SEC filings, recalls.",
+  "repository": {
+    "url": "https://github.com/big-storage/datahub-v2-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "datahub-v2-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DATAHUB_API_KEY",
+          "description": "Paid API key for one of the Data Hub v2 theme listings (RapidAPI subscription key; or a Worker/Zyla secret with DATAHUB_API_STYLE). Optional: without it the server returns a small built-in demo sample.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "DATAHUB_API_STYLE",
+          "description": "Auth style: rapidapi (default), bearer, or x-zyla-secret.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "DATAHUB_BASE_URL",
+          "description": "Optional API base URL override. Default: https://cybersecurity-vulnerabilities-and-exploits-api.p.rapidapi.com (set https://<theme-host> for another RapidAPI listing).",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

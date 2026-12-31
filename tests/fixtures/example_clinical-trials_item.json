@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "dataset": "clinicaltrials",
+ "item": {
+  "id": "NCT07861308",
+  "dataset": "clinicaltrials",
+  "published_at": "2026-10-06",
+  "updated_at": "2026-10-06",
+  "title": "Diabetes Distress, Medication Adherence Barriers, Self-Management, and Glycemic Control in Adults With Type 2 Diabetes",
+  "category": "Type 2 Diabetes Mellitus",
+  "severity_or_status": "NOT_YET_RECRUITING",
+  "source_key": "NCT07861308",
+  "archive_key": "archives/clinicaltrials/2026-10.jsonl.gz",
+  "summary_short": "This observational study will examine the relationships among diabetes distress, practical barriers to medication use, diabetes self-management, and glycemic control in adults with type 2 diabetes. Participants who meet the study criteria and agree to take part will complete questionnaires about their personal and clinical characteristics, diabetes distress, medication-taking barriers, and diabet…",
+  "meta": {
+   "sponsor": "Bilecik Seyh Edebali Universitesi",
+   "study_type": "OBSERVATIONAL",
+   "phases": [],
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Diabetes Distress",
+    "Medication Adherence Barriers",
+    "Diabetes self-managemen"
+   ],
+   "enrollment": 137,
+   "start": "2026-12-15",
+   "primary_completion": "2027-08-15",
+   "last_update": "2026-10-06"
+  }
+ }
+}

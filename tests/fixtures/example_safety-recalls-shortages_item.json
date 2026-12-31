@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "dataset": "openfda-recalls",
+ "item": {
+  "id": "Z-3080-2026",
+  "dataset": "openfda-recalls",
+  "published_at": "2026-09-23",
+  "updated_at": "2026-09-15",
+  "title": "BD SWITZERLAND SARL — BD Alaris Pump Infusion Sets 10561554* 10885403232565 50885403232563 BD Alaris Pump Infusion Set, 15 Micron Filter, Back Check Valve, 3 SmartSite Y-sites 10015861A 1088540323262…",
+  "category": "Devices",
+  "severity_or_status": "Class I",
+  "source_key": "Z-3080-2026",
+  "archive_key": "archives/openfda-recalls/2026-09.jsonl.gz",
+  "summary_short": "Due to discrepancies in specific attributes in the performance data for infusion sets, which may lead to inappropriate pump performance.",
+  "meta": {
+   "sub": "device-enforcement",
+   "firm": "BD SWITZERLAND SARL",
+   "classification": "Class I",
+   "status": "Ongoing",
+   "event_id": "99298",
+   "state": "N/A",
+   "country": "Switzerland",
+   "distribution": "U.S.: Nation-wide - AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, GU, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN,…",
+   "initiated": "2026-08-19",
+   "voluntary": "Voluntary: Firm initiated"
+  }
+ }
+}

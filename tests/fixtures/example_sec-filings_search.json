@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "dataset": "sec-8k",
+ "query": {
+  "q": "acquisition",
+  "since": "2026-09-01",
+  "until": "2026-12-31",
+  "category": null,
+  "severity": null,
+  "limit": 2,
+  "offset": 0
+ },
+ "count": 2,
+ "total": 550,
+ "total_capped": false,
+ "has_more": true,
+ "pagination": {
+  "total": 550,
+  "total_capped": false,
+  "limit": 2,
+  "offset": 0,
+  "returned": 2,
+  "has_more": true
+ },
+ "items": [
+  {
+   "id": "0001213900-26-132821",
+   "dataset": "sec-8k",
+   "published_at": "2026-12-28",
+   "updated_at": null,
+   "title": "LightWave Acquisition Corp. — 8-K item 5.07",
+   "category": "5.07",
+   "severity_or_status": "8-K",
+   "source_key": "0001213900-26-132821",
+   "archive_key": "archives/sec-8k/2026-12.jsonl.gz",
+   "summary_short": "LightWave Acquisition Corp. filed Form 8-K on 2026-12-28 reporting item(s) 5.07. Period 2026-12-24."
+  },
+  {
+   "id": "0001493152-26-057897",
+   "dataset": "sec-8k",
+   "published_at": "2026-12-22",
+   "updated_at": null,
+   "title": "Quetta Acquisition Corp — 8-K item 8.01",
+   "category": "8.01",
+   "severity_or_status": "8-K",
+   "source_key": "0001493152-26-057897",
+   "archive_key": "archives/sec-8k/2026-12.jsonl.gz",
+   "summary_short": "Quetta Acquisition Corp filed Form 8-K on 2026-12-22 reporting item(s) 8.01. Period 2026-12-17."
+  }
+ ]
+}

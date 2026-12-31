@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datahub-v2-mcp"
+version = "0.1.0"
+description = "MCP server for the Data Hub v2 API: 5 domains, 10 US public datasets, 3-year full-text search."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "big-storage" }]
+keywords = ["mcp", "model-context-protocol", "data", "cve", "sec-edgar", "clinical-trials", "federal-register", "recalls"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Communications",
+]
+dependencies = ["mcp>=2.4,<3"]
+
+[project.optional-dependencies]
+test = ["mcp>=2.4,<3"]
+
+[project.scripts]
+datahub-v2-mcp = "datahub_v2_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/big-storage/datahub-v2-mcp"
+Repository = "https://github.com/big-storage/datahub-v2-mcp"
+
+[tool.setuptools]
+packages = ["datahub_v2_mcp"]

@@ -1,0 +1,34 @@
+# Smithery configuration file (legacy stdio format — kept for directory compatibility)
+# NOTE (2026-12-30): Smithery shut down its hosted connection services and CLI/submission
+# on 2026-10-31; smithery.ai remains a directory. See MCP-LAUNCH-GUIDE.md for the current
+# listing routes (Official MCP Registry, Glama, MCP Market, mcp.so).
+# Docs: https://smithery.ai/docs/build/project-config
+
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      datahubApiKey:
+        type: string
+        title: Data Hub API key
+        description: RapidAPI subscription key for the KR & Global Data Hub API. Leave empty to try demo mode.
+        default: ""
+      datahubApiStyle:
+        type: string
+        title: Auth style
+        description: rapidapi (default), bearer or x-zyla-secret.
+        enum: [rapidapi, bearer, x-zyla-secret]
+        default: rapidapi
+  commandFunction: |-
+    (config) => ({
+      command: "python",
+      args: ["-m", "datahub_v2_mcp"],
+      env: {
+        ...(config.datahubApiKey !== undefined && config.datahubApiKey !== "" && { DATAHUB_API_KEY: String(config.datahubApiKey) }),
+        ...(config.datahubApiStyle !== undefined && { DATAHUB_API_STYLE: String(config.datahubApiStyle) }),
+      },
+    })
+  exampleConfig:
+    datahubApiKey: ""
+    datahubApiStyle: rapidapi

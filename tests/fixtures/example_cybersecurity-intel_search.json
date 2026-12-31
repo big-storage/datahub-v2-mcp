@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "dataset": "nvd-cve",
+ "query": {
+  "q": "windows",
+  "since": "2026-12-01",
+  "until": "2026-12-31",
+  "category": null,
+  "severity": null,
+  "limit": 2,
+  "offset": 0
+ },
+ "count": 2,
+ "total": 1000,
+ "total_capped": true,
+ "has_more": true,
+ "pagination": {
+  "total": 1000,
+  "total_capped": true,
+  "limit": 2,
+  "offset": 0,
+  "returned": 2,
+  "has_more": true
+ },
+ "items": [
+  {
+   "id": "CVE-2026-14593",
+   "dataset": "nvd-cve",
+   "published_at": "2026-12-23",
+   "updated_at": "2026-12-23",
+   "title": "CVE-2026-14593 — NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window acros…",
+   "category": "CWE-770",
+   "severity_or_status": "HIGH 7.5",
+   "source_key": "CVE-2026-14593",
+   "archive_key": "archives/nvd-cve/2026-12.jsonl.gz",
+   "summary_short": "NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total compu…"
+  },
+  {
+   "id": "CVE-2026-124332",
+   "dataset": "nvd-cve",
+   "published_at": "2026-12-20",
+   "updated_at": "2026-12-22",
+   "title": "CVE-2026-124332 — In old versions of Windows, libcurl with Schannel may ignore a user-specified TLS 1.3 minimum version requirement. In Windows 10 and earlier, and in Windows Server 2019 and earlier,…",
+   "category": "CWE-757",
+   "severity_or_status": "HIGH 7.5",
+   "source_key": "CVE-2026-124332",
+   "archive_key": "archives/nvd-cve/2026-12.jsonl.gz",
+   "summary_short": "In old versions of Windows, libcurl with Schannel may ignore a user-specified TLS 1.3 minimum version requirement. In Windows 10 and earlier, and in Windows Server 2019 and earlier, when libcurl is built to use the native Windows TLS backend Schannel, and when `CURLOPT_SSLVERSION` or `CURLOPT_PROXY_SSLVERSION` is set to `CURL_SSLVERSION_TLSv1_3` without a maximum TLS version also set (or the comm…"
+  }
+ ]
+}

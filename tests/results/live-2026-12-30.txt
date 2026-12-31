@@ -1,0 +1,82 @@
+== A. Package / metadata
+[PASS] pyproject: name datahub-v2-mcp + version 0.1.0
+[PASS] pyproject: console script datahub-v2-mcp
+[PASS] pyproject: depends on mcp>=2.4,<3
+[PASS] README: has mcp-name marker for PyPI ownership
+[PASS] README: Claude Desktop and Cursor config examples present
+[PASS] server.json: registry manifest fields — Search 860k US public records: CVEs, clinical trials, SEC filings, recalls.
+[PASS] smithery.yaml: startCommand + configSchema + commandFunction
+[PASS] MCP-LAUNCH-GUIDE.md exists
+[PASS] all Python files compile
+[PASS] no secret-like literals in package
+[PASS] catalog: 5 domains / 10 datasets / 860,620 records
+[PASS] catalog: domains cover all 10 datasets exactly once
+[PASS] config: empty env -> demo mode, rapidapi default
+[PASS] config: key set -> live mode
+[PASS] config: custom non-rapidapi base -> bearer style
+[PASS] config: subscribe URL override
+[PASS] config: placeholder subscribe URL is marked
+[PASS] config: rejects unknown style
+[PASS] config: safe_summary hides key
+== B. Client unit tests (mock)
+[PASS] client: rapidapi headers accepted (X-RapidAPI-Key/Host)
+[PASS] client: bearer style auto-detected for non-rapidapi base
+[PASS] client: get_item 404 -> None
+[PASS] client: get_item returns item with meta
+[PASS] client: 401 -> DataHubError(status=401)
+[PASS] client: retries 503 and recovers
+[PASS] client: search_all pages 100 at a time (limit=120 -> 120 rows)
+[PASS] client: missing key raises missing_api_key
+== C. MCP protocol — demo mode
+[PASS] demo: initialize -> server datahub-v2 0.1.0
+[PASS] demo: instructions mention DATAHUB_API_KEY
+[PASS] demo: exactly 7 tools with expected names — ['cybersecurity_intel_search', 'clinical_trials_search', 'sec_filings_search', 'federal_register_search', 'safety_recalls_shortages_search', 'datahub_get_record', 'datahub_list_datasets']
+[PASS] demo: every tool has description + object input schema
+[PASS] demo: cybersecurity_intel_search schema (query/dataset/since/until/severity/category/limit/offset)
+[PASS] demo: sec_filings_search schema has form_type
+[PASS] demo: datahub_get_record requires dataset + record_id
+[PASS] demo: datahub_list_datasets -> 5 domains, 10 datasets, demo mode + subscribe_url
+[PASS] demo: cybersecurity_intel_search -> demo sample + notice + subscribe_url — items=3
+[PASS] demo: query filter works on demo samples (acquisition -> sec-8k demo row)
+[PASS] demo: Form D demo query returns demo row
+[PASS] demo: get_record demo hit returns record with meta
+[PASS] demo: get_record handles id with slash (SR/03947/26)
+[PASS] demo: get_record miss -> found false
+[PASS] demo: safety_recalls_shortages_search limit respected
+[PASS] demo: clinical_trials_search returns trial sample
+[PASS] demo: federal_register_search returns FR sample
+[12/30/26 20:12:32] INFO     Tool 'cybersecurity_intel_search'     server.py:539
+                             rejected arguments: ['limit']                      
+[PASS] demo: limit out of schema range -> protocol-level error (isError)
+[PASS] demo: invalid cybersecurity_intel_search {'since': '2026/01/01'} -> structured invalid_parameter — Invalid "since" value "2026/01/01". Expected YYYY-MM-DD.
+[PASS] demo: invalid cybersecurity_intel_search {'since': '2026-02-31'} -> structured invalid_parameter — Invalid "since" date "2026-02-31". Expected a real calendar date YYYY-MM-DD.
+[PASS] demo: invalid cybersecurity_intel_search {'since': '2026-12-01', 'until': '2026-01-01'} -> structured invalid_parameter — "since" (2026-12-01) must be on or before "until" (2026-01-01).
+[PASS] demo: invalid cybersecurity_intel_search {'dataset': 'bogus'} -> structured invalid_parameter — Invalid "dataset" value "bogus". Allowed: all, cisa-kev, nvd-cve.
+[PASS] demo: invalid sec_filings_search {'form_type': '10-K'} -> structured invalid_parameter — Invalid "form_type". Use "8-K", "D" or "both".
+[PASS] demo: invalid safety_recalls_shortages_search {'dataset': 'nvd-cve'} -> structured invalid_parameter — Invalid "dataset" value "nvd-cve". Allowed: all, openfda-recalls, openfda-drug-shortages, 
+[PASS] demo: invalid datahub_get_record {'dataset': 'nope', 'record_id': 'x'} -> structured invalid_parameter — Unknown dataset "nope". Known: cisa-kev, nvd-cve, clinicaltrials, sec-8k, sec-form-d, fede
+[PASS] demo: invalid datahub_get_record {'dataset': 'cisa-kev', 'record_id': ''} -> structured invalid_parameter — "record_id" must be a non-empty id of 200 characters or fewer.
+== D. MCP protocol — mock live API
+[PASS] mock-live: list_datasets live_mode true, no notice
+[PASS] mock-live: cybersecurity_intel_search cisa-kev -> 1 live item
+[PASS] mock-live: dataset=all merges cisa-kev + nvd-cve and trims to limit — {'cisa-kev': {'dataset': 'cisa-kev', 'total': 2, 'total_capped': False, 'returned': 2, 'has_more': False}, 'nvd-cve': {'dataset': 'nvd-cve', 'total': 2, 'total_capped': False, 'returned': 2, 'has_more': False}}
+[PASS] mock-live: sec_filings_search paginates (50 rows from 126 matching) — total=126
+[PASS] mock-live: get_record returns meta detail
+[PASS] mock-live: get_record miss -> ok true, found false
+[PASS] mock-live: clinical_trials_search hits /v2/clinicaltrials/search
+[PASS] mock-live: 401 -> structured error with hint + subscribe_url
+[PASS] mock-live: get_record 401 -> structured error
+== E. Live Worker v2.1.1
+[PASS] LIVE: list_datasets live_mode true
+[PASS] LIVE: cybersecurity_intel_search(cisa-kev, windows) -> 3 items — ids=['CVE-2026-20805', 'CVE-2025-60710', 'CVE-2025-59230'] total=78
+[PASS] LIVE: cybersecurity_intel_search(nvd-cve, supply chain, HIGH) -> 2 items — total=33
+[PASS] LIVE: clinical_trials_search(tourette) -> 2 NCT items
+[PASS] LIVE: sec_filings_search(8-K, 2.01, acquisition) -> 2 items — total=29
+[PASS] LIVE: sec_filings_search(Form D, since 2026-12-01) -> 2 items
+[PASS] LIVE: federal_register_search(Proposed Rule, FCC) -> 2 items
+[PASS] LIVE: safety_recalls_shortages_search(lead, all) -> 3 items — ['cpsc-recalls', 'eu-safety-gate']
+[PASS] LIVE: get_record(nvd-cve CVE-2026-93350) -> meta cvss 6.8 CWE-918
+[PASS] LIVE: get_record(eu-safety-gate SR/03947/26) found
+[PASS] LIVE: get_record miss -> ok true found false
+
+TOTAL: 73 passed, 0 failed

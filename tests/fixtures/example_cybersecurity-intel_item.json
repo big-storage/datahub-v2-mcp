@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "dataset": "nvd-cve",
+ "item": {
+  "id": "CVE-2026-14593",
+  "dataset": "nvd-cve",
+  "published_at": "2026-12-23",
+  "updated_at": "2026-12-23",
+  "title": "CVE-2026-14593 — NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window acros…",
+  "category": "CWE-770",
+  "severity_or_status": "HIGH 7.5",
+  "source_key": "CVE-2026-14593",
+  "archive_key": "archives/nvd-cve/2026-12.jsonl.gz",
+  "summary_short": "NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total compu…",
+  "meta": {
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "cvss_version": "V30",
+   "cwe": "CWE-770",
+   "status": "Awaiting Analysis",
+   "refs": 3
+  }
+ }
+}
