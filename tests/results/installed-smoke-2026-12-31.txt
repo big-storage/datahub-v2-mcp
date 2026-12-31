@@ -1,0 +1,5 @@
+server: datahub-v2 0.1.0
+tools: 7 ['cybersecurity_intel_search', 'clinical_trials_search', 'sec_filings_search', 'federal_register_search', 'safety_recalls_shortages_search', 'datahub_get_record', 'datahub_list_datasets']
+list_datasets: True False 860620 10
+subscribe_url: https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/cybersecurity-vulnerabilities-and-exploits-api/pricing
+demo search: demo 2 ['CVE-2026-52728', 'CVE-2026-161211']
