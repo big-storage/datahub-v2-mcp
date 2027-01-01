@@ -17,6 +17,12 @@ Works with Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed and any o
 - **PyPI**: <https://pypi.org/project/datahub-v2-mcp/> (`datahub-v2-mcp` 0.1.0, MIT)
 - **Source**: <https://github.com/big-storage/datahub-v2-mcp>
 
+## Try it on Glama
+
+[![datahub-v2-mcp MCP server on Glama](https://glama.ai/mcp/servers/big-storage/datahub-v2-mcp/badges/score.svg)](https://glama.ai/mcp/servers/big-storage/datahub-v2-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/big-storage/datahub-v2-mcp) you can browse the server's tools and check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools
 
 | Tool | What it does |
