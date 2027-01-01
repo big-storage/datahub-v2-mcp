@@ -23,6 +23,12 @@ Works with Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Zed and any o
 
 On the [Glama listing](https://glama.ai/mcp/servers/big-storage/datahub-v2-mcp) you can browse the server's tools and check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
+## Listed on mcpservers.org
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/big-storage/datahub-v2-mcp)
+
+Also listed in the [mcpservers.org directory](https://mcpservers.org/servers/big-storage/datahub-v2-mcp).
+
 ## Tools
 
 | Tool | What it does |
