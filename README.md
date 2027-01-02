@@ -2,6 +2,10 @@
 
 <!-- mcp-name: io.github.big-storage/datahub-v2-mcp -->
 
+> **Start free (200 calls/mo, no credit card) → Upgrade to RapidAPI PRO ($19.99/mo)**
+>
+> Pick the RapidAPI v2 listing for the domain you need — every listing has a free **BASIC** plan (200 calls/month, 10 requests/min) and the same **PRO** plan at **$19.99/month** (20,000 calls/month, 60 requests/min): [Cybersecurity & Exploits](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/cybersecurity-vulnerabilities-and-exploits-api) · [Clinical Trials](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/clinical-trials-search-api) · [SEC Filings](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/us-sec-filings-api-form-d-and-8-k) · [Federal Register](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/us-federal-register-api) · [Recalls & Drug Shortages](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/product-recalls-and-drug-shortages-api)
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server for the **Data Hub v2 API**: full-text search over **860,620 US public records** (2024-01-01 .. 2026-12-29, updated daily) across **10 datasets in 5 domains**.
 
 | Domain | Datasets | Records |
